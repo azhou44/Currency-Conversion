@@ -48,7 +48,6 @@ metrics:
     folder: Base Currency Metrics
   - unique_name: Total Product Cost_sum
     folder: Base Currency Metrics
-
 relationships:
   - unique_name: factinternetsales_productkey_to_Product Dimension_Product Code
     from:
@@ -79,6 +78,7 @@ relationships:
       dataset: factinternetsales
       join_columns:
         - orderdatekey
+    role_play: Order {0}
     to:
       dimension: Date Dimension
       level: Date Key Join
@@ -95,6 +95,7 @@ relationships:
       dataset: factinternetsales
       join_columns:
         - orderdatekey
+    role_play: Order {0}
     to:
       dimension: Date Dimension
       level: W Date Key Join
@@ -186,4 +187,3 @@ relationships:
     to:
       dimension: Currency Dimension
       level: Currency Join
-
