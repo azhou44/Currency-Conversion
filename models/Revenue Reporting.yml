@@ -79,6 +79,7 @@ relationships:
       dataset: factinternetsales
       join_columns:
         - orderdatekey
+    role_play: Ship {0}
     to:
       dimension: Date Dimension
       level: Date Key Join
@@ -87,6 +88,7 @@ relationships:
       dataset: factinternetsales
       join_columns:
         - shipdatekey
+    role_play: Ship {0}
     to:
       dimension: Date Dimension
       level: W Date Key Join
