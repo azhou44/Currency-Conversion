@@ -10,8 +10,8 @@ expression: |-
           SELF
       ),
           Descendants(
-          [Currency Dimension].[Currency Join Hierarchy].CurrentMember,
-          [Currency Dimension].[Currency Join Hierarchy].[Base 2 Currency],
+          [Date Dimension].[Date Month Hierarchy].CurrentMember,
+          [Date Dimension].[Date Month Hierarchy].[DayMonth],
           SELF
       )
       ),
