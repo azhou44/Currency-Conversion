@@ -136,21 +136,19 @@ relationships:
     to:
       dimension: Currency Dimension
       level: Rate Type
-  - unique_name: factinternetsales_currencykey_to_Currency Dimension_Base 2 Currency
-    from:
-      dataset: factinternetsales
-      join_columns:
-        - currencykey
-    to:
-      dimension: Currency Dimension
-      level: Base 2 Currency
-  - unique_name: >-
-      factcurrencyrate_conversion_currencykey_from_to_Currency Dimension_Base 2
-      Currency
+  - unique_name: factcurrencyrate_conversion_datekey_to_Date Dimension_Date Key Join
     from:
       dataset: factcurrencyrate_conversion
       join_columns:
-        - currencykey_from
+        - datekey
     to:
-      dimension: Currency Dimension
-      level: Base 2 Currency
+      dimension: Date Dimension
+      level: Date Key Join
+  - unique_name: factcurrencyrate_conversion_datekey_to_Date Dimension_W Date Key Join
+    from:
+      dataset: factcurrencyrate_conversion
+      join_columns:
+        - datekey
+    to:
+      dimension: Date Dimension
+      level: W Date Key Join

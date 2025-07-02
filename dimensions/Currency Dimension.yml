@@ -113,11 +113,6 @@ hierarchies:
     label: Rate Type Hierarchy
     levels:
       - unique_name: Rate Type
-  - unique_name: Currency Join Hierarchy
-    label: Currency Join Hierarchy
-    filter_empty: 'no'
-    levels:
-      - unique_name: Base 2 Currency
 level_attributes:
   - unique_name: Base Currency
     label: Base Currency
@@ -144,13 +139,5 @@ level_attributes:
       - ratetype
     name_column: ratetype
     sort_column: ratetype
-  - unique_name: Base 2 Currency
-    label: Base 2 Currency
-    contains_unique_names: false
-    dataset: dimcurrency_base2
-    is_unique_key: false
-    key_columns:
-      - currencykey
-    name_column: currencyalternatekey
 relationships: []
 type: standard
