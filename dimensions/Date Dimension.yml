@@ -145,7 +145,7 @@ hierarchies:
             key_columns:
               - month
             name_column: month
-      - unique_name: DayMonth
+      - unique_name: DayWeek
         secondary_attributes:
           - unique_name: d_day_of_week_number
             label: Day Of Week Number
@@ -213,7 +213,7 @@ hierarchies:
               - week_of_year
             name_column: week_of_year
             sort_column: week_of_year
-      - unique_name: DayMonth
+      - unique_name: DayWeek
       - unique_name: W Date Key Join
         is_hidden: true
 level_attributes:
@@ -241,7 +241,7 @@ level_attributes:
     name_column: month
     sort_column: month
     time_unit: month
-  - unique_name: DayMonth
+  - unique_name: DayWeek
     label: Day
     description: Day level of standard calendar Month Hierarchy
     allowed_calcs_for_dma:
