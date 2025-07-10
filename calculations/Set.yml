@@ -1,5 +1,0 @@
-unique_name: Set
-object_type: metric_calc
-label: Set
-expression: IIF( IsEmpty([Measures].[Order Quantity_sum]), 1, [Measures].[Order Quantity_sum] )
-is_hidden: false

@@ -1,7 +1,0 @@
-unique_name: Month Count per Product Sold
-object_type: metric_calc
-label: Month Count per Product Sold
-expression: >-
-  ([Product Dimension].[Product Hierarchy].CurrentMember,
-  [Measures].[Order_Month_count])
-is_hidden: false

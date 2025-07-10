@@ -295,16 +295,5 @@ level_attributes:
     name_column: date_name
     sort_column: datekey
     time_unit: day
-relationships:
-  - unique_name: dim_time_dataset_datekey_to_Period Selector_Date Join
-    from:
-      dataset: dim_time_dataset
-      hierarchy: Date Month Hierarchy
-      join_columns:
-        - datekey
-      level: YearMonth
-    to:
-      dimension: Period Selector
-      level: Date Join
-    type: embedded
+relationships: []
 type: time
