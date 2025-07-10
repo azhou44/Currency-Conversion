@@ -1,0 +1,8 @@
+unique_name: Period Count per Product Sold
+object_type: metric_calc
+label: Period Count per Product Sold
+expression: |-
+  ([Product Dimension].[Product Hierarchy].CurrentMember, 
+  [Period Selector].[Selector Hierarchy].CurrentMember, 
+  [Measures].[Order_Period_count])
+is_hidden: false

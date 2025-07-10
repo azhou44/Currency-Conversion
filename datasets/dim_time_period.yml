@@ -1,0 +1,19 @@
+unique_name: dim_time_period
+object_type: dataset
+label: dim_time_period
+columns:
+  - name: pk_date
+    data_type: datetime
+  - name: datekey
+    data_type: long
+  - name: month
+    data_type: date
+
+connection_id: As_Adventure
+sql: |-
+  SELECT TIMESTAMP(date_day) as pk_date,
+          cast(FORMAT_DATE("%Y%m%d", date_day) as INT) as datekey,
+          DATE_TRUNC(date_day, MONTH) as month
+          FROM UNNEST(GENERATE_DATE_ARRAY(DATE('2006-01-01'), DATE('2008-07-31'), INTERVAL 1 DAY)) AS date_day
+
+     

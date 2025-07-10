@@ -1,0 +1,37 @@
+unique_name: factsoldproducts
+object_type: dataset
+label: factsoldproducts
+columns:
+  - name: productkey
+    data_type: long
+  - name: Months
+    data_type: date
+connection_id: As_Adventure
+sql: >
+
+  WITH Products AS
+  (
+  SELECT
+  productkey
+  FROM 
+  `atscale-sales-demo.as_adventure_small_training.dimproduct`
+  GROUP BY 
+  productkey
+  ),
+
+
+  Months AS 
+  (
+  SELECT 
+  DATE_TRUNC(date_day, MONTH) as month
+  FROM UNNEST(GENERATE_DATE_ARRAY(DATE('2006-01-01'), DATE('2008-07-31'), INTERVAL 1 DAY)) AS date_day
+
+  )
+
+  SELECT
+  productkey,
+  month
+  FROM Products CROSS JOIN Months 
+  GROUP BY
+  productkey,
+  month

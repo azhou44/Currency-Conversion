@@ -1,0 +1,7 @@
+unique_name: Products Sold Count
+object_type: metric_calc
+label: Products Sold Count
+expression: |-
+  ( [Product Dimension].[Product Hierarchy].CurrentMember,
+   [Measures].[salesordernumber_count])
+is_hidden: false

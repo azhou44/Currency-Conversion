@@ -1,0 +1,6 @@
+unique_name: Order_Month_count
+object_type: metric
+label: Month_Count
+calculation_method: count distinct
+column: Order Month
+dataset: factinternetsales

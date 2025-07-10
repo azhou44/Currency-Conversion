@@ -49,6 +49,15 @@ metrics:
   - unique_name: Total Product Cost_sum
     folder: Base Currency Metrics
   - unique_name: Reporting Sales Amount_agg
+  - unique_name: Set
+  - unique_name: TestSET
+  - unique_name: salesordernumber_count
+  - unique_name: Products Sold Count
+  - unique_name: Total Prod Quantity
+  - unique_name: Order_Month_count
+  - unique_name: Period Count per Product Sold
+  - unique_name: Month Count per Product Sold
+  - unique_name: Order_Period_count
 relationships:
   - unique_name: factinternetsales_productkey_to_Product Dimension_Product Code
     from:
@@ -152,3 +161,19 @@ relationships:
     to:
       dimension: Date Dimension
       level: W Date Key Join
+  - unique_name: factsoldproducts_productkey_to_Product Dimension_Product Code
+    from:
+      dataset: factsoldproducts
+      join_columns:
+        - productkey
+    to:
+      dimension: Product Dimension
+      level: Product Code
+  - unique_name: factsoldproducts_Months_to_Date Dimension_Month
+    from:
+      dataset: factsoldproducts
+      join_columns:
+        - Months
+    to:
+      dimension: Date Dimension
+      level: Month

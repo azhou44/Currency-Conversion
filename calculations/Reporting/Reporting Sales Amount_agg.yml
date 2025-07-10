@@ -11,7 +11,7 @@ expression: |-
       ),
           Descendants(
           [Date Dimension].[Date Month Hierarchy].CurrentMember,
-          [Date Dimension].[Date Month Hierarchy].[DayMonth],
+          [Date Dimension].[Date Month Hierarchy].[Month],
           SELF
       )
       ),

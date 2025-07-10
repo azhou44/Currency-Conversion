@@ -1,0 +1,6 @@
+unique_name: salesordernumber_count
+object_type: metric
+label: Transaction Count
+calculation_method: count non-null
+column: salesordernumber
+dataset: factinternetsales

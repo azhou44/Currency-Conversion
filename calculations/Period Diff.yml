@@ -1,0 +1,7 @@
+unique_name: Period Diff
+object_type: metric_calc
+label: Period Diff
+expression: >-
+  [Measures].[Month Count per Product Sold] - [Measures].[Period Count per
+  Product Sold]
+is_hidden: false

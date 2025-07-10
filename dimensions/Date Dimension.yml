@@ -119,9 +119,6 @@ hierarchies:
   - unique_name: Date Month Hierarchy
     label: Date Month Hierarchy
     description: A Gregorian Date Hierarchy.  Organizes time by Year, Quarter, Month, Day
-    default_member:
-      apply_only_when_in_query: false
-      expression: '[Date Dimension].[Date Month Hierarchy].[Month].[2007-06-01]'
     filter_empty: 'yes'
     folder: Date Attributes
     levels:
@@ -235,6 +232,11 @@ level_attributes:
     time_unit: quarter
   - unique_name: Month
     label: Month
+    custom_empty_member:
+      name: '0000-00-00'
+      key:
+        - '0000-00-00'
+      sort_name: '0000-00-00'
     dataset: dim_time_dataset
     key_columns:
       - month
@@ -293,4 +295,16 @@ level_attributes:
     name_column: date_name
     sort_column: datekey
     time_unit: day
+relationships:
+  - unique_name: dim_time_dataset_datekey_to_Period Selector_Date Join
+    from:
+      dataset: dim_time_dataset
+      hierarchy: Date Month Hierarchy
+      join_columns:
+        - datekey
+      level: YearMonth
+    to:
+      dimension: Period Selector
+      level: Date Join
+    type: embedded
 type: time

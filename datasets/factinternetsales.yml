@@ -54,5 +54,8 @@ columns:
     data_type: datetime
   - name: shipdate
     data_type: datetime
+  - name: Order Month
+    data_type: date
+    sql: CAST(DATE_TRUNC(orderdate, MONTH) as Date) as ordermonth
 connection_id: As_Adventure
 table: factinternetsales

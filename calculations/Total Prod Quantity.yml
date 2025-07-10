@@ -1,0 +1,7 @@
+unique_name: Total Prod Quantity
+object_type: metric_calc
+label: Total Prod Quantity
+expression: >-
+  ([Product Dimension].[Product Hierarchy].[All], [Measures].[Order
+  Quantity_sum])
+is_hidden: false

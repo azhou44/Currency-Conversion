@@ -4,7 +4,7 @@ label: Product Dimension
 hierarchies:
   - unique_name: Product Hierarchy
     label: Product Hierarchy
-    filter_empty: 'yes'
+    filter_empty: 'no'
     levels:
       - unique_name: Product Category
       - unique_name: Product Sub-Category

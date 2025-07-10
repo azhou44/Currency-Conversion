@@ -1,0 +1,6 @@
+unique_name: Order_Period_count
+object_type: metric
+label: Period_Count
+calculation_method: count distinct
+column: Months
+dataset: factsoldproducts

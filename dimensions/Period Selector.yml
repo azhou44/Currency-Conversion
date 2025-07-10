@@ -1,0 +1,32 @@
+unique_name: Period Selector
+object_type: dimension
+label: Period Selector
+hierarchies:
+  - unique_name: Selector Hierarchy
+    label: Selector Hierarchy
+    filter_empty: 'no'
+    levels:
+      - unique_name: Period Month
+      - unique_name: Date Join
+        is_hidden: true
+level_attributes:
+  - unique_name: Period Month
+    label: Period Month
+    contains_unique_names: false
+    dataset: dim_time_period
+    is_unique_key: false
+    key_columns:
+      - month
+    name_column: month
+    sort_column: month
+  - unique_name: Date Join
+    label: Date Join
+    contains_unique_names: false
+    dataset: dim_time_period
+    is_unique_key: false
+    key_columns:
+      - datekey
+    name_column: datekey
+    sort_column: datekey
+relationships: []
+type: standard

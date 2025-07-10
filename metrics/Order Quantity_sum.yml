@@ -5,3 +5,4 @@ calculation_method: sum
 column: orderquantity
 dataset: factinternetsales
 format: '#,###.0;(#,###.0)'
+unrelated_dimensions_handling: empty
