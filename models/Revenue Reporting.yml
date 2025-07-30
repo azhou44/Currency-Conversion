@@ -4,6 +4,7 @@ label: Revenue Reporting
 dimensions: []
 metrics:
   - unique_name: Order Quantity_sum
+    folder: Test
   - unique_name: FX Rate
     folder: FX Rates
   - unique_name: Actual FX Rate
@@ -48,8 +49,9 @@ metrics:
     folder: Base Currency Metrics
   - unique_name: Total Product Cost_sum
     folder: Base Currency Metrics
+    
   - unique_name: Reporting Sales Amount_agg
-
+    folder: Test
 relationships:
   - unique_name: factinternetsales_productkey_to_Product Dimension_Product Code
     from:
@@ -84,23 +86,6 @@ relationships:
     to:
       dimension: Date Dimension
       level: Date Key Join
-  - unique_name: factinternetsales_shipdatekey_to_Date Dimension_W Date Key Join
-    from:
-      dataset: factinternetsales
-      join_columns:
-        - shipdatekey
-    role_play: Ship {0}
-    to:
-      dimension: Date Dimension
-      level: W Date Key Join
-  - unique_name: factinternetsales_orderdatekey_to_Date Dimension_W Date Key Join
-    from:
-      dataset: factinternetsales
-      join_columns:
-        - orderdatekey
-    to:
-      dimension: Date Dimension
-      level: W Date Key Join
   - unique_name: factinternetsales_currencykey_to_Currency Dimension_Base Currency
     from:
       dataset: factinternetsales
@@ -145,11 +130,3 @@ relationships:
     to:
       dimension: Date Dimension
       level: Date Key Join
-  - unique_name: factcurrencyrate_conversion_datekey_to_Date Dimension_W Date Key Join
-    from:
-      dataset: factcurrencyrate_conversion
-      join_columns:
-        - datekey
-    to:
-      dimension: Date Dimension
-      level: W Date Key Join

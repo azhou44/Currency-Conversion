@@ -194,25 +194,6 @@ hierarchies:
             sort_column: pk_date
       - unique_name: Date Key Join
         is_hidden: true
-  - unique_name: Date Week Hierarchy
-    label: Date Week Hierarchy
-    filter_empty: 'yes'
-    folder: Date Attributes
-    levels:
-      - unique_name: YearWeek
-      - unique_name: Week
-        secondary_attributes:
-          - unique_name: d_week_of_year
-            label: Week Of Year
-            dataset: dim_time_dataset
-            folder: Date Attributes
-            key_columns:
-              - week_of_year
-            name_column: week_of_year
-            sort_column: week_of_year
-      - unique_name: DayWeek
-      - unique_name: W Date Key Join
-        is_hidden: true
 level_attributes:
   - unique_name: YearMonth
     label: Year
@@ -259,37 +240,10 @@ level_attributes:
     name_column: date_name
     sort_column: pk_date
     time_unit: day
-  - unique_name: YearWeek
-    label: Year
-    dataset: dim_time_dataset
-    key_columns:
-      - year
-    name_column: year_name
-    sort_column: year
-    time_unit: year
-  - unique_name: Week
-    label: Week
-    dataset: dim_time_dataset
-    key_columns:
-      - week
-    name_column: week_name
-    sort_column: week
-    time_unit: week
   - unique_name: Date Key Join
     label: Date Key Join
     dataset: dim_time_dataset
     is_hidden: true
-    key_columns:
-      - datekey
-    name_column: date_name
-    sort_column: datekey
-    time_unit: day
-  - unique_name: W Date Key Join
-    label: W Date Key Join
-    contains_unique_names: false
-    dataset: dim_time_dataset
-    is_hidden: true
-    is_unique_key: false
     key_columns:
       - datekey
     name_column: date_name
